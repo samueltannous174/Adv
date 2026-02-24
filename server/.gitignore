@@ -1,0 +1,17 @@
+# Maven / Java
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+.settings/
+.classpath
+.project
+*.iml
+.idea/
+.vscode/
+.DS_Store
+logs/
+.env
